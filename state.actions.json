@@ -841,10 +841,10 @@
         "siteNm": "CGV 용산아이파크몰",
         "last_notified": 0
       }
-    }
+    },
+    "30001790|0013": {}
   },
-  "runs": 3,
-  "consecutive_failures": 1138,
-  "last_ok": "2026-07-31T20:50:53+09:00",
-  "last_error": "RuntimeError: Cloudflare 차단 페이지에 걸림"
+  "runs": 4,
+  "consecutive_failures": 0,
+  "last_ok": "2026-12-29T02:15:27+09:00"
 }
