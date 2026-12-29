@@ -842,10 +842,80 @@
         "last_notified": 0
       }
     },
-    "30001790|0013": {}
+    "30001790|0013": {
+      "20270106_018_0700": {
+        "free": 329,
+        "total": 624,
+        "screen": "IMAX관",
+        "fmt": "IMAX LASER 2D",
+        "start": "0700",
+        "movNm": "듄-파트 3",
+        "siteNm": "CGV 용산아이파크몰",
+        "last_notified": 1798534777
+      },
+      "20270106_018_1005": {
+        "free": 267,
+        "total": 624,
+        "screen": "IMAX관",
+        "fmt": "IMAX LASER 2D",
+        "start": "1005",
+        "movNm": "듄-파트 3",
+        "siteNm": "CGV 용산아이파크몰",
+        "last_notified": 1798534777
+      },
+      "20270106_018_1310": {
+        "free": 239,
+        "total": 624,
+        "screen": "IMAX관",
+        "fmt": "IMAX LASER 2D",
+        "start": "1310",
+        "movNm": "듄-파트 3",
+        "siteNm": "CGV 용산아이파크몰",
+        "last_notified": 1798534777
+      },
+      "20270106_018_1615": {
+        "free": 235,
+        "total": 624,
+        "screen": "IMAX관",
+        "fmt": "IMAX LASER 2D",
+        "start": "1615",
+        "movNm": "듄-파트 3",
+        "siteNm": "CGV 용산아이파크몰",
+        "last_notified": 1798534777
+      },
+      "20270106_018_1920": {
+        "free": 160,
+        "total": 624,
+        "screen": "IMAX관",
+        "fmt": "IMAX LASER 2D",
+        "start": "1920",
+        "movNm": "듄-파트 3",
+        "siteNm": "CGV 용산아이파크몰",
+        "last_notified": 1798534777
+      },
+      "20270106_018_2225": {
+        "free": 305,
+        "total": 624,
+        "screen": "IMAX관",
+        "fmt": "IMAX LASER 2D",
+        "start": "2225",
+        "movNm": "듄-파트 3",
+        "siteNm": "CGV 용산아이파크몰",
+        "last_notified": 1798534777
+      },
+      "20270106_018_2530": {
+        "free": 401,
+        "total": 624,
+        "screen": "IMAX관",
+        "fmt": "IMAX LASER 2D",
+        "start": "2530",
+        "movNm": "듄-파트 3",
+        "siteNm": "CGV 용산아이파크몰",
+        "last_notified": 1798534777
+      }
+    }
   },
-  "runs": 6,
-  "consecutive_failures": 8,
-  "last_ok": "2026-12-29T06:45:01+09:00",
-  "last_error": "RuntimeError: Cloudflare 차단 페이지에 걸림"
+  "runs": 7,
+  "consecutive_failures": 0,
+  "last_ok": "2026-12-29T17:59:37+09:00"
 }
