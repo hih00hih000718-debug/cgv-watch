@@ -845,7 +845,7 @@
     "30001790|0013": {}
   },
   "runs": 6,
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "last_ok": "2026-12-29T06:45:01+09:00",
   "last_error": "RuntimeError: Cloudflare 차단 페이지에 걸림"
 }
