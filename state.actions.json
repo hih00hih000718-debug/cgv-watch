@@ -884,7 +884,7 @@
         "last_notified": 1798534777
       },
       "20270106_018_1920": {
-        "free": 103,
+        "free": 102,
         "total": 624,
         "screen": "IMAX관",
         "fmt": "IMAX LASER 2D",
@@ -894,7 +894,7 @@
         "last_notified": 1798534777
       },
       "20270106_018_2225": {
-        "free": 225,
+        "free": 222,
         "total": 624,
         "screen": "IMAX관",
         "fmt": "IMAX LASER 2D",
@@ -904,7 +904,7 @@
         "last_notified": 1798534777
       },
       "20270106_018_2530": {
-        "free": 344,
+        "free": 346,
         "total": 624,
         "screen": "IMAX관",
         "fmt": "IMAX LASER 2D",
@@ -915,7 +915,7 @@
       }
     }
   },
-  "runs": 9,
+  "runs": 10,
   "consecutive_failures": 0,
-  "last_ok": "2026-12-31T00:29:49+09:00"
+  "last_ok": "2026-12-31T01:23:49+09:00"
 }
