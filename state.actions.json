@@ -916,7 +916,7 @@
     }
   },
   "runs": 11,
-  "consecutive_failures": 26,
+  "consecutive_failures": 27,
   "last_ok": "2026-12-31T22:57:31+09:00",
   "last_error": "RuntimeError: Cloudflare 차단 페이지에 걸림"
 }
